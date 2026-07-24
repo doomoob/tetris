@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../test_gpt_pro.srcs/sources_1/new/ROM.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/board.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/clk_25.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/collision.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/debounce.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/piece_controller.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/screen.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/vga_controller.v" \
+"../../../../test_gpt_pro.srcs/sources_1/new/tetris_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

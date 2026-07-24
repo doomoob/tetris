@@ -1,0 +1,325 @@
+
+*** Running vivado
+    with args -log tetris_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source tetris_top.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Dec  8 20:35:20 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source tetris_top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/utils_1/imports/synth_1/tetris_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/utils_1/imports/synth_1/tetris_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top tetris_top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2004
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1028.457 ; gain = 467.457
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'tetris_top' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/tetris_top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'vga_controller' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/vga_controller.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/vga_controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'clk_25' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/clk_25.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'clk_25' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/clk_25.v:3]
+INFO: [Synth 8-6157] synthesizing module 'debounce' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/debounce.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'debounce' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/debounce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'board' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/board.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'board' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/board.v:3]
+INFO: [Synth 8-6157] synthesizing module 'piece_controller' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/piece_controller.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'piece_controller' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/piece_controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'piece_collide' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/piece_colide.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'piece_collide' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/piece_colide.v:3]
+INFO: [Synth 8-6157] synthesizing module 'screen' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/screen.v:3]
+INFO: [Synth 8-6157] synthesizing module 'piece_rom' [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/ROM.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'piece_rom' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/ROM.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'screen' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/screen.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'tetris_top' (0#1) [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/sources_1/new/tetris_top.v:4]
+WARNING: [Synth 8-7129] Port piece_id[4] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[3] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[2] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[1] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rotation[1] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rotation[0] in module screen is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1137.887 ; gain = 576.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1137.887 ; gain = 576.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1137.887 ; gain = 576.887
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1137.887 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/constrs_1/new/constrain.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/constrs_1/new/constrain.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.srcs/constrs_1/new/constrain.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/tetris_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/tetris_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1224.051 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1224.051 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1224.051 ; gain = 663.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1224.051 ; gain = 663.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1224.051 ; gain = 663.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1224.051 ; gain = 663.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   12 Bit       Adders := 2     
+	   2 Input   11 Bit       Adders := 10    
+	   2 Input   10 Bit       Adders := 10    
+	   3 Input   10 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 7     
+	   2 Input    6 Bit       Adders := 1     
+	   3 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 8     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 4     
++---RAMs : 
+	              12K Bit	(160 X 80 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   80 Bit        Muxes := 2     
+	   5 Input   12 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 5     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 10    
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 32    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port piece_id[4] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[3] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[2] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port piece_id[1] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rotation[1] in module screen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rotation[0] in module screen is either unconnected or has no load
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "tetris_top/board_inst/grid_reg",trying to implement using LUTRAM
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1233.832 ; gain = 672.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+---------------------+-----------+----------------------+---------------------------------+
+|Module Name | RTL Object          | Inference | Size (Depth x Width) | Primitives                      | 
++------------+---------------------+-----------+----------------------+---------------------------------+
+|tetris_top  | board_inst/grid_reg | Implied   | 256 x 80             | RAM32X1D x 160 RAM128X1D x 160  | 
++------------+---------------------+-----------+----------------------+---------------------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1333.820 ; gain = 772.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1437.812 ; gain = 876.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+---------------------+-----------+----------------------+---------------------------------+
+|Module Name | RTL Object          | Inference | Size (Depth x Width) | Primitives                      | 
++------------+---------------------+-----------+----------------------+---------------------------------+
+|tetris_top  | board_inst/grid_reg | Implied   | 256 x 80             | RAM32X1D x 160 RAM128X1D x 160  | 
++------------+---------------------+-----------+----------------------+---------------------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance sc/rom_inst/data_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 1437.812 ; gain = 876.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1588.168 ; gain = 1027.168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1588.168 ; gain = 1027.168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1588.168 ; gain = 1027.168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1588.168 ; gain = 1027.168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1590.172 ; gain = 1029.172
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1590.172 ; gain = 1029.172
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    28|
+|3     |LUT1      |    27|
+|4     |LUT2      |    57|
+|5     |LUT3      |    51|
+|6     |LUT4      |   161|
+|7     |LUT5      |   273|
+|8     |LUT6      |   212|
+|9     |MUXF7     |    40|
+|10    |MUXF8     |    20|
+|11    |RAM128X1D |   160|
+|12    |RAM32X1D  |   160|
+|13    |RAMB18E1  |     1|
+|14    |FDCE      |   103|
+|15    |FDPE      |     4|
+|16    |FDRE      |     8|
+|17    |IBUF      |     6|
+|18    |OBUF      |    14|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1590.172 ; gain = 1029.172
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 13 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:00:37 . Memory (MB): peak = 1590.172 ; gain = 943.008
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1590.172 ; gain = 1029.172
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1599.309 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 409 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1603.012 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 320 instances were transformed.
+  RAM128X1D => RAM128X1D (MUXF7(x2), RAMD64E(x4)): 160 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 160 instances
+
+Synth Design complete | Checksum: f3a4a827
+INFO: [Common 17-83] Releasing license: Synthesis
+40 Infos, 19 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1603.012 ; gain = 1232.961
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1603.012 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Lenovo/OneDrive/Desktop/an - test M3/test_gpt_pro/test_gpt_pro.runs/synth_1/tetris_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file tetris_top_utilization_synth.rpt -pb tetris_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 20:36:10 2025...
